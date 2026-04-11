@@ -11,7 +11,23 @@ namespace CAYONA_Act4.Controllers
             return View();
         }
 
-        public IActionResult Privacy()
+        public IActionResult Film()
+        {
+            return View();
+        }
+
+        public IActionResult FilmGallery()
+        {
+            return View();
+        }
+
+        public IActionResult BinondoGallery()
+        {
+            return View();
+        }
+
+
+        public IActionResult About()
         {
             return View();
         }
