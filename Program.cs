@@ -1,3 +1,7 @@
+using Microsoft.EntityFrameworkCore;
+using CAYONA_Act4.Data;
+
+
 namespace CAYONA_Act4
 {
     public class Program
@@ -8,6 +12,9 @@ namespace CAYONA_Act4
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+
+            builder.Services.AddDbContext<ApplicationDbContext>(options =>
+                options.UseSqlServer(builder.Configuration.GetConnectionString("Booking")));
 
             var app = builder.Build();
 

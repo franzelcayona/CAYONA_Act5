@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Success";
+}
+
+@model CAYONA_Act4.Models.Booking
+
+<h2>Booking Successful!</h2>
+
+<p>Thank you @Model.FirstName @Model.LastName</p>
+
+<p>We received your booking for:</p>
+
+<ul>
+    <li>@Model.EventDate</li>
+    <li>@Model.Location</li>
+    <li>@Model.PhoneNumber</li>
+    <li>@Model.InstagramHandle</li>
+</ul>

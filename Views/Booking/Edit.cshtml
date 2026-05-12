@@ -1,0 +1,52 @@
+﻿namespace CAYONA_Act4.Views.Booking
+{
+    public class Edit
+    {
+
+@model CAYONA_Act4.Models.Booking
+
+<div class="container mt-5">
+    <h2>Edit Booking</h2>
+
+    <form asp-action="Edit" method="post">
+
+        <input type="hidden" asp-for="Id" />
+
+        <div class="mb-3">
+            <label>First Name</label>
+            <input asp-for="FirstName" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Last Name</label>
+            <input asp-for="LastName" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Phone Number</label>
+            <input asp-for="PhoneNumber" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Instagram</label>
+            <input asp-for="InstagramHandle" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Event Date</label>
+            <input asp-for="EventDate" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Location</label>
+            <input asp-for="Location" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Save Changes
+        </button>
+
+    </form>
+</div>
+    }
+}
