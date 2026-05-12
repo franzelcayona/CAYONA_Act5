@@ -1,0 +1,64 @@
+﻿@{
+    ViewData["Title"] = "Inquiries";
+}
+
+
+@model CAYONA_Act4.Models.Booking
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-dark text-white text-center">
+                    <h3>Photography Booking</h3>
+                </div>
+
+                <div class="card-body p-4">
+
+                    <form asp-action="Submit" method="post">
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">First Name</label>
+                                <input asp-for="FirstName" class="form-control" />
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Last Name</label>
+                                <input asp-for="LastName" class="form-control" />
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Phone Number</label>
+                            <input asp-for="PhoneNumber" class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Instagram Handle</label>
+                            <input asp-for="InstagramHandle" class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Event Date</label>
+                            <input asp-for="EventDate" type="date" class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Location</label>
+                            <input asp-for="Location" class="form-control" />
+                        </div>
+
+                        <button type="submit" class="btn btn-dark w-100">
+                            Submit Booking
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
